@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Omnichannel Intelligence & Cohort Retention Analytics
+# 🛒 Brazilian E-Commerce Sales, Customer Retention & Freight Analysis
 ### Enterprise SQL KPI Engine, RFM Segmentation, 12-Month Cohort Retention & Financial Freight Audit
 
 ### 📥 Dataset Source & Data Access
