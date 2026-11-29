@@ -56,7 +56,7 @@ To diagnose and resolve these operational leaks, an enterprise data pipeline was
 
 * The 12-month cohort retention analysis revealed that the vast majority of customer churn occurred immediately within the first 30 days after the initial transaction.
 
-* Once a customer surpassed Month 1 without placing a second order, retention leveled off into a flat, negligible baseline. This proved that customer churn is driven by a lack of immediate post-delivery engagement rather than long-term platform dissatisfaction.
+* Once a customer surpassed Month 1 without placing a second order, retention leveled off into a flat, negligible baseline. Retention analysis showed substantial early customer drop-off, suggesting an opportunity to test post-delivery engagement strategies.
 ---
 
 ### 3. High-Value Concentration in Champions
