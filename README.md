@@ -1,4 +1,4 @@
-# 🛒 Brazilian E-Commerce Sales & Customer Retention Analysis
+# 🛒 Brazilian E-Commerce Sales and Customer Retention Analysis
 ### SQL KPI Engine, RFM Segmentation and 12-Month Cohort Retention
 
 ### 📥 Dataset Source & Data Access
