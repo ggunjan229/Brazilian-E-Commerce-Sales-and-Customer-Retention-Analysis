@@ -1,5 +1,5 @@
-# 🛒 Brazilian E-Commerce Sales, Customer Retention & Freight Analysis
-### Enterprise SQL KPI Engine, RFM Segmentation, 12-Month Cohort Retention & Financial Freight Audit
+# 🛒 Brazilian E-Commerce Sales & Customer Retention Analysis
+### Enterprise SQL KPI Engine, RFM Segmentation and 12-Month Cohort Retention
 
 ### 📥 Dataset Source & Data Access
 The raw data is sourced from the official **Brazilian E-Commerce Public Dataset by Olist** on Kaggle:
