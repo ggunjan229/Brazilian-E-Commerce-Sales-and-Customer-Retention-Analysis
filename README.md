@@ -107,13 +107,13 @@ To diagnose and resolve these operational leaks, an enterprise data pipeline was
 ├── Script 02: KPI Engine (AOV, Repeat Purchase Rate, SLAs)
 └── Script 03: RFM Customer Segmentation (NTILE Quintiles)
 │
-┌───────┴────────────────────────┐
-▼                                ▼
-[ 03_Excel Financial Model ]    [ 04_Power BI Executive Suite ]
-├── Power Query Multi-Join      ├── Star Schema Data Model
-├── Dynamic Array Formulas      ├── 15+ Advanced DAX Measures
-├── Freight Variance Audit      ├── Page 1: Growth & Logistics SLA
-└── Rate-Card Leakage Detection └── Page 2: RFM & Cohort Dynamics
+┌───────┴────────────────────────────┐
+▼                                    ▼
+[ 03_Excel Financial Model ]       [ 04_Power BI Executive Suite ]
+├── Power Query Multi-Join         ├── Star Schema Data Model
+├── Dynamic Array Formulas         ├── 15+ Advanced DAX Measures
+├── Freight Variance Analysis      ├── Page 1: Growth & Logistics SLA
+└── Rate-Card Leakage Detection    └── Page 2: RFM & Cohort Dynamics
 
 ```
 ---
@@ -124,7 +124,7 @@ To diagnose and resolve these operational leaks, an enterprise data pipeline was
 | :--- | :--- | :--- |
 | **Python** | Data Cleaning, Pipeline Automation & EDA | `pandas`, `numpy`, `matplotlib`, `seaborn`, `pyarrow` (Parquet) |
 | **PostgreSQL** | Relational Star Schema & Analytics Engine | `NTILE(5)`, `CASE WHEN`, `EXTRACT(EPOCH)`, Window Functions, CTEs |
-| **Microsoft Excel** | Financial Reconciliation & Freight Audits | Power Query, `LET()`, `XLOOKUP()`, `SORT(UNIQUE())`, Dynamic Spills |
+| **Microsoft Excel** | Financial Reconciliation & Freight Analysis | Power Query, `LET()`, `XLOOKUP()`, `SORT(UNIQUE())`, Dynamic Spills |
 | **Power BI** | Executive BI Dashboarding & Modeling | Star Schema, `CALCULATE()`, `AVERAGEX()`, `CROSSFILTER()`, Matrix Heatmaps |
 | **Git / GitHub** | Version Control & Portfolio Presentation | Production directory architecture, Git hygiene, `.gitignore` |
 
